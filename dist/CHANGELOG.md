@@ -1,6 +1,6 @@
 # Change Log
 
-## NEXT
+## 1.3.0
 
 - Add Foundry VTT v13 support.
 - Move module metadata and release publishing links to GitHub.
