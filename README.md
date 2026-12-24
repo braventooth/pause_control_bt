@@ -1,7 +1,7 @@
 # BT - Pause Control
 
-![Supported Foundry Versions: 13](https://img.shields.io/endpoint?url=https%3A%2F%2Ffoundryshields.com%2Fversion%3Fstyle%3Dflat%26url%3Dhttps%3A%2F%2Fgithub.com%2Fbraventooth%2Fpause_control_bt%2Freleases%2Flatest%2Fdownload%2Fmodule.json)
-![Supported Game Systems: All](https://img.shields.io/endpoint?url=https%3A%2F%2Ffoundryshields.com%2Fsystem%3FnameType%3Dfull%26showVersion%3D1%26style%3Dflat%26url%3Dhttps%253A%252F%252Fgithub.com%252Fbraventooth%252Fpause_control_bt%252Freleases%252Flatest%252Fdownload%252Fmodule.json)
+Supported Foundry Versions: 13
+Supported Game Systems: All
 
 Offers several options for controlling pause state.
 
