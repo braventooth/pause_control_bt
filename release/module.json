@@ -2,7 +2,7 @@
 	"id": "koboldworks-pause-control",
 	"title": "BT - Pause Control ⏯️",
 	"description": "Allows automation of pausing and unpausing in certain situations.",
-	"version": "1.2.0",
+	"version": "1.3.0",
 	"authors": [
 		{
 			"name": "MKAh",
