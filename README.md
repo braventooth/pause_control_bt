@@ -1,6 +1,6 @@
 # BT - Pause Control
 
-Supported Foundry Versions: 13
+Supported Foundry Versions: 13,
 Supported Game Systems: All
 
 Offers several options for controlling pause state.
