@@ -20,6 +20,7 @@ This is a community-maintained Foundry VTT v13 adaptation of Pause Control, orig
 
 ## Donations
 
+If you wanna drop MKAh a coffee, here's the link.
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/I2I13O9VZ)
 
 ## License
