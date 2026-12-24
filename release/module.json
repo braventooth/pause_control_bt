@@ -1,0 +1,32 @@
+{
+	"id": "koboldworks-pause-control",
+	"title": "BT - Pause Control ⏯️",
+	"description": "Allows automation of pausing and unpausing in certain situations.",
+	"version": "1.2.0",
+	"authors": [
+		{
+			"name": "MKAh",
+			"url": "https://gitlab.com/mkahvi",
+			"discord": "manaflower",
+			"ko-fi": "mkahvi"
+		}
+	],
+	"esmodules": ["pause-control.mjs"],
+	"languages": [
+		{
+			"lang": "en",
+			"path": "lang/en.json"
+		}
+	],
+	"compatibility": {
+		"minimum": 13,
+		"verified": 13
+	},
+	"license": "https://raw.githubusercontent.com/braventooth/pause_control_bt/main/LICENSE",
+	"readme": "https://raw.githubusercontent.com/braventooth/pause_control_bt/main/README.md",
+	"changelog": "https://raw.githubusercontent.com/braventooth/pause_control_bt/main/CHANGELOG.md",
+	"manifest": "https://github.com/braventooth/pause_control_bt/releases/latest/download/module.json",
+	"download": "https://github.com/braventooth/pause_control_bt/releases/latest/download/pause-control.zip",
+	"url": "https://github.com/braventooth/pause_control_bt",
+	"bugs": "https://github.com/braventooth/pause_control_bt/issues"
+}
